@@ -1,0 +1,6 @@
+services:
+    Catlyn\WhiteThemeBundle\Controller\ColoursController:
+        public: true
+        arguments:
+            $config: '%catlyn_white_theme.config%'
+        tags: ['controller.service_arguments']

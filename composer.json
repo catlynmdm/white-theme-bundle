@@ -1,0 +1,37 @@
+{
+    "name": "catlyn/white-theme-bundle",
+    "description": "White theme for the classic Catlyn admin: light navigation, toolbars and tabs, with colours you set in config",
+    "type": "catlyn-bundle",
+    "license": "GPL-3.0-only",
+    "homepage": "https://catlyn.io",
+    "keywords": ["catlyn", "pim", "theme", "admin", "white"],
+    "support": {
+        "issues": "https://github.com/catlynmdm/white-theme-bundle/issues",
+        "source": "https://github.com/catlynmdm/white-theme-bundle"
+    },
+    "authors": [
+        {
+            "name": "Vezo Labs",
+            "homepage": "https://vezolabs.com"
+        }
+    ],
+    "require": {
+        "php": "~8.4.0 || ~8.5.0 || ~8.6.0",
+        "catlyn/admin-ui-classic-bundle": "^1.0",
+        "catlyn/catlyn": "^1.0",
+        "symfony/framework-bundle": "^7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "Catlyn\\WhiteThemeBundle\\": "src/"
+        }
+    },
+    "extra": {
+        "catlyn": {
+            "bundles": ["Catlyn\\WhiteThemeBundle\\CatlynWhiteThemeBundle"]
+        },
+        "branch-alias": {
+            "dev-main": "1.x-dev"
+        }
+    }
+}

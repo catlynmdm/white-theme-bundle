@@ -1,0 +1,5 @@
+# Loaded automatically for enabled bundles. Kept under /admin so the admin firewall and session apply.
+catlyn_white_theme:
+    resource: '../../src/Controller/'
+    type: attribute
+    prefix: /admin/catlyn/white-theme

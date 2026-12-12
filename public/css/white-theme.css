@@ -1,0 +1,392 @@
+/**
+ * Catlyn White Theme
+ *
+ * Light colours for the classic admin. The values below are the defaults; the ones set
+ * in config (catlyn_white_theme) arrive in colours.css, loaded after this file.
+ */
+:root {
+    --cwt-accent: #1d4ed8;
+    --cwt-accent-text: #ffffff;
+    --cwt-background: #f3f5f8;
+    --cwt-surface: #ffffff;
+    --cwt-hover: #eef2f7;
+    --cwt-border: #dde2e8;
+    --cwt-text: #1f2937;
+    --cwt-muted: #6b7280;
+    --cwt-logo: url(/bundles/catlynadmin/img/logo-gray.svg);
+}
+
+/* ---------- page and left navigation ---------- */
+
+#catlyn_body,
+#catlyn_loading.loaded,
+#catlyn_tree_preview {
+    background: var(--cwt-background);
+}
+
+#catlyn_sidebar {
+    background: var(--cwt-surface);
+    border-right: 1px solid var(--cwt-border);
+}
+
+#catlyn_navigation li {
+    color: var(--cwt-text);
+    border-bottom: 1px solid transparent;
+}
+
+#catlyn_navigation li svg path {
+    fill: var(--cwt-muted);
+}
+
+/* the icons are white drawings: turn them dark */
+#catlyn_navigation li .x-menu-item-main-icon,
+#catlyn_navigation li > img {
+    filter: invert(100%);
+    opacity: .6;
+}
+
+#catlyn_navigation li:hover .x-menu-item-main-icon,
+#catlyn_navigation li.active .x-menu-item-main-icon {
+    opacity: 1;
+}
+
+/* this one sits on its own coloured tile */
+#catlyn_navigation li.catlyn_workspace_nav_button > img {
+    filter: none;
+    opacity: 1;
+}
+
+#catlyn_navigation li:hover,
+#catlyn_navigation li.active {
+    background-color: var(--cwt-hover);
+}
+
+#catlyn_navigation li:hover svg path,
+#catlyn_navigation li.active svg path {
+    fill: var(--cwt-accent);
+}
+
+#catlyn_avatar {
+    background: var(--cwt-surface);
+}
+
+#catlyn_logout img,
+#catlyn_status > * {
+    filter: invert(100%);
+    opacity: .65;
+}
+
+#catlyn_signet {
+    background-color: var(--cwt-accent);
+}
+
+#notification_value {
+    background-color: var(--cwt-accent);
+    color: var(--cwt-accent-text);
+}
+
+#catlyn_tooltip {
+    background: var(--cwt-text);
+}
+
+#catlyn_tooltip:after {
+    border-right-color: var(--cwt-text);
+}
+
+#catlyn_tooltip.right:after {
+    border-left-color: var(--cwt-text);
+}
+
+/* ---------- flyout and context menus ---------- */
+
+.x-menu-body-default {
+    background-color: var(--cwt-surface);
+}
+
+.x-menu-default {
+    border: 1px solid var(--cwt-border);
+    box-shadow: 0 8px 24px rgba(15, 23, 42, .12);
+}
+
+.x-menu-item-default {
+    border-top: 1px solid transparent;
+}
+
+.x-menu-item-text-default,
+.x-menu-item-default .x-menu-item-text {
+    color: var(--cwt-text);
+}
+
+.x-menu-item-default.x-menu-item-active {
+    background-color: var(--cwt-hover);
+}
+
+.x-menu-item-default.x-menu-item-active .x-menu-item-text-default {
+    color: var(--cwt-text);
+}
+
+.x-menu-icon-separator-default {
+    border-left-color: transparent;
+    background-color: transparent;
+}
+
+.x-menu-item-separator-default {
+    border-top-color: var(--cwt-border);
+    background-color: var(--cwt-surface);
+}
+
+.x-menu-item-arrow-default {
+    filter: invert(100%);
+    opacity: .6;
+}
+
+.x-menu .catlyn_material_icon,
+.x-menu .catlyn_icon_material,
+.catlyn_navigation_flyout .x-menu-item-icon-default[class*="catlyn_nav_icon"],
+.catlyn_navigation_flyout .x-menu-item-icon-default[class*="catlyn_material_icon"] {
+    filter: invert(100%);
+    opacity: .7;
+}
+
+/* ---------- main tab bar ---------- */
+
+#catlyn_panel_tabs > .x-tab-bar,
+#catlyn_panel_tabs > .x-panel-bodyWrap > .x-tab-bar {
+    background-color: var(--cwt-background);
+    background-image: var(--cwt-logo);
+}
+
+#catlyn_panel_tabs > .x-panel-bodyWrap > .x-tab-bar > .x-tab-bar-body .x-tab,
+#catlyn_panel_tabs > .x-panel-bodyWrap > .x-tab-bar .x-tab-default-top {
+    background: transparent;
+    border-left: 1px solid transparent;
+    border-radius: 6px 6px 0 0;
+}
+
+#catlyn_panel_tabs > .x-panel-bodyWrap > .x-tab-bar .x-tab .x-tab-inner-default {
+    color: var(--cwt-muted);
+}
+
+#catlyn_panel_tabs > .x-panel-bodyWrap > .x-tab-bar .x-tab-bar-body .x-tab.x-tab-over {
+    background: var(--cwt-hover);
+}
+
+#catlyn_panel_tabs > .x-panel-bodyWrap > .x-tab-bar .x-tab-bar-body .x-tab-active,
+#catlyn_panel_tabs > .x-panel-bodyWrap > .x-tab-bar .x-tab-bar-body .x-tab-active.x-tab-over {
+    background: var(--cwt-surface);
+    border-color: var(--cwt-surface);
+    box-shadow: inset 0 2px 0 var(--cwt-accent);
+}
+
+#catlyn_panel_tabs > .x-panel-bodyWrap > .x-tab-bar .x-tab-active .x-tab-inner-default {
+    color: var(--cwt-text);
+}
+
+#catlyn_panel_tabs > .x-panel-bodyWrap > .x-tab-bar > .x-tab-bar-body .x-tab-active + .x-tab {
+    border-color: transparent;
+}
+
+#catlyn_panel_tabs > .x-panel-bodyWrap > .x-tab-bar .x-tab .x-tab-close-btn,
+#catlyn_panel_tabs > .x-panel-bodyWrap > .x-tab-bar .x-tab-active .x-tab-close-btn {
+    background-color: var(--cwt-hover);
+    color: var(--cwt-muted);
+}
+
+#catlyn_panel_tabs > .x-panel-bodyWrap > .x-tab-bar .x-tab-close-btn-over {
+    background-color: var(--cwt-border) !important;
+    color: var(--cwt-text);
+}
+
+#catlyn_panel_tabs > .x-panel-bodyWrap > .x-tab-bar .x-box-scroller-tab-bar-default {
+    background: var(--cwt-background);
+}
+
+#catlyn_panel_tabs > .x-panel-bodyWrap > .x-panel-body > .x-tabpanel-child {
+    border-color: var(--cwt-surface);
+    background: var(--cwt-surface);
+}
+
+/* ---------- element toolbar ---------- */
+
+.catlyn_main_toolbar.x-toolbar-default {
+    background: var(--cwt-surface);
+}
+
+.catlyn_main_toolbar .x-btn,
+.catlyn_main_toolbar .x-btn.x-btn-disabled {
+    background-color: var(--cwt-surface);
+    box-shadow: inset 0 0 0 1px var(--cwt-border);
+    border-radius: 4px;
+}
+
+.catlyn_main_toolbar .x-btn.x-btn-over {
+    background-color: var(--cwt-hover);
+}
+
+.catlyn_main_toolbar .x-btn.x-btn-pressed,
+.catlyn_main_toolbar .x-btn.x-btn-menu-active {
+    background-color: var(--cwt-hover);
+    box-shadow: inset 0 0 0 1px var(--cwt-accent);
+}
+
+.catlyn_main_toolbar .x-btn .x-btn-inner {
+    color: var(--cwt-text);
+}
+
+.catlyn_main_toolbar .x-btn.x-btn-disabled .x-btn-inner {
+    color: var(--cwt-muted);
+}
+
+.catlyn_main_toolbar .x-toolbar-text,
+.catlyn_main_toolbar .x-form-cb-label {
+    color: var(--cwt-muted);
+}
+
+.catlyn_main_toolbar .x-btn .x-btn-icon-el.catlyn_material_icon,
+.catlyn_main_toolbar .x-btn .x-btn-icon-el.catlyn_icon_share,
+.catlyn_main_toolbar .x-btn-wrap.x-btn-arrow-right:after,
+.catlyn_main_toolbar .x-btn-wrap.x-btn-split-right:after {
+    filter: invert(100%);
+    opacity: .75;
+}
+
+.catlyn_main_toolbar .x-btn-wrap.x-btn-split-right > .x-btn-button:after {
+    border-color: var(--cwt-border);
+}
+
+/* the save button keeps its own colour and white icon */
+.catlyn_main_toolbar .catlyn_save_button,
+.catlyn_main_toolbar .catlyn_save_button.x-btn-disabled {
+    background-color: #28a050;
+    box-shadow: none;
+}
+
+.catlyn_main_toolbar .catlyn_save_button .x-btn-inner {
+    color: #fff;
+}
+
+.catlyn_main_toolbar .catlyn_save_button .x-btn-icon-el,
+.catlyn_main_toolbar .catlyn_save_button .x-btn-wrap.x-btn-arrow-right:after,
+.catlyn_main_toolbar .catlyn_save_button .x-btn-wrap.x-btn-split-right:after {
+    filter: none;
+    opacity: 1;
+}
+
+/* ---------- element tabs (Edit, Properties, Versions ...) ---------- */
+
+.catlyn_editor_tabbar {
+    background: var(--cwt-surface);
+    border-bottom: 1px solid var(--cwt-border);
+}
+
+.catlyn_editor_tabbar .x-tab {
+    background: var(--cwt-surface);
+}
+
+.catlyn_editor_tabbar .x-tab.x-tab-active + .x-tab,
+.catlyn_editor_tabbar .x-tab:first-child {
+    border-color: var(--cwt-surface);
+}
+
+.catlyn_editor_tabbar .x-tab .x-tab-inner-default {
+    color: var(--cwt-muted) !important;
+}
+
+.catlyn_editor_tabbar .x-tab .catlyn_material_icon {
+    filter: invert(100%);
+    opacity: .6;
+}
+
+.catlyn_editor_tabbar .x-tab.x-tab-over {
+    background: var(--cwt-hover);
+}
+
+.catlyn_editor_tabbar .x-tab.x-tab-active {
+    background: var(--cwt-surface);
+    box-shadow: inset 0 -2px 0 var(--cwt-accent);
+}
+
+.catlyn_editor_tabbar .x-tab.x-tab-active .x-tab-inner-default,
+.catlyn_editor_tabbar .x-tab.x-tab-over .x-tab-inner-default {
+    color: var(--cwt-text) !important;
+}
+
+.catlyn_editor_tabbar .x-tab.x-tab-active .catlyn_material_icon,
+.catlyn_editor_tabbar .x-tab.x-tab-over .catlyn_material_icon {
+    filter: invert(100%);
+    opacity: 1;
+}
+
+/* ---------- left and right trees ---------- */
+
+.catlyn_main_accordion .x-panel-header,
+.catlyn_main_accordion .x-collapsed .x-panel-header,
+.catlyn_main_accordion .x-panel-header.x-panel-header-collapsed.x-accordion-hd-over {
+    background: var(--cwt-surface);
+}
+
+.catlyn_main_accordion .x-panel-header.x-panel-header-collapsed,
+.catlyn_main_accordion .x-collapsed .x-panel-header {
+    border-bottom: 1px solid var(--cwt-border) !important;
+}
+
+.catlyn_main_accordion .x-panel-header.x-accordion-hd-over,
+.catlyn_main_accordion .x-panel-header.x-panel-header-collapsed.x-accordion-hd-over {
+    background: var(--cwt-hover);
+}
+
+.catlyn_main_accordion .x-panel-header .x-title-text,
+.catlyn_main_accordion .x-collapsed .x-panel-header .x-title-text {
+    color: var(--cwt-text);
+}
+
+.catlyn_main_accordion .catlyn_icon_material,
+.catlyn_main_accordion .x-collapsed .catlyn_icon_material {
+    filter: invert(100%);
+    opacity: .75;
+}
+
+.catlyn_main_accordion .x-accordion-hd .x-tool-img,
+.catlyn_main_accordion .x-collapsed .x-accordion-hd .x-tool-img {
+    color: var(--cwt-muted);
+}
+
+.catlyn_main_accordion .x-panel-body,
+.catlyn_main_accordion .x-grid-body {
+    background: var(--cwt-surface);
+}
+
+/* ---------- buttons, windows, lists ---------- */
+
+.catlyn_button_black,
+.x-btn-default-small,
+.x-btn-default-medium,
+.x-btn-default-large {
+    background-color: var(--cwt-accent);
+    border-color: var(--cwt-accent);
+}
+
+.x-window-header-default,
+.x-window-default,
+.x-panel-default-framed {
+    border-color: var(--cwt-border);
+}
+
+.x-panel-header-default-framed-top {
+    background-color: var(--cwt-surface);
+}
+
+.x-accordion-hd .x-tool-img {
+    color: var(--cwt-muted);
+}
+
+.x-boundlist-selected,
+.x-boundlist-item-over {
+    background: var(--cwt-hover);
+    border-color: var(--cwt-hover);
+    color: var(--cwt-text);
+}
+
+.x-keyboard-mode .x-view-item-focused {
+    outline: 1px dashed var(--cwt-accent) !important;
+}
