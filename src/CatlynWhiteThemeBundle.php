@@ -37,6 +37,6 @@ final class CatlynWhiteThemeBundle extends AbstractCatlynBundle implements Catly
     public function getCssPaths(): array
     {
         // the colours come last so they win over the defaults in the stylesheet
-        return ['/bundles/catlynwhitetheme/css/white-theme.css', '/admin/catlyn/white-theme/colours.css'];
+        return ['/bundles/catlynwhitetheme/css/white-theme.css', EventListener\PublicColoursListener::PATH];
     }
 }

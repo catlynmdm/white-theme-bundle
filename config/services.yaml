@@ -4,3 +4,10 @@ services:
         arguments:
             $config: '%catlyn_white_theme.config%'
         tags: ['controller.service_arguments']
+
+    # Before the firewall (priority 8): the login page links the colours too.
+    Catlyn\WhiteThemeBundle\EventListener\PublicColoursListener:
+        arguments:
+            $colours: '@Catlyn\WhiteThemeBundle\Controller\ColoursController'
+        tags:
+            - { name: kernel.event_listener, event: kernel.request, priority: 16 }
